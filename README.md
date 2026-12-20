@@ -1,8 +1,5 @@
 # 24079100027-license-lab
 
-
-# Course Material Organizer
-
 一个计划使用 Python 开发的课程资料整理工具，旨在帮助学生更加方便地管理课程文件和学习资料。
 
 ## 1. 项目简介
